@@ -1,0 +1,7 @@
+# Introduction
+
+Monitoring coral reefs and marine protected areas (MPAs) traditionally relies on visual underwater census (UVC) protocols that generate structured tabular data [@Hill2004; @Thompson2017]. While effective, these methods are resource-intensive, sensitive to observer bias, and limited in their ability to capture qualitative or contextual information.  
+
+Recent advances in text-to-text regression with large language models allow numerical predictions to be derived directly from unstructured text inputs [@GoogleRLM2025]. This development raises the question: can diver-style free-text logs provide a feasible alternative or complement to structured UVC tables in ecological monitoring?  
+
+We address this question through a simulation experiment. We generate synthetic reef states, derive both UVC-like tabular observations and text logs, and benchmark regression models across modalities. This approach allows a conceptual evaluation of monitoring design choices without immediate field data.

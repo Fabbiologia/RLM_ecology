@@ -1,0 +1,7 @@
+# Discussion
+
+This experiment demonstrates that regression language models trained on diver-style text logs can achieve predictive accuracy approaching that of classical tabular models. Text inputs provide additional advantages by integrating qualitative descriptors, contextual details, and multilingual flexibility.  
+
+Implications include the possibility of lowering barriers to monitoring participation, enabling community scientists and rangers to contribute logs without strict tabular protocols. At the same time, structured UVC remains critical for standardized metrics and long-term comparability.  
+
+Limitations include reliance on synthetic data and simplified observer behaviours. Future work should apply this framework to paired real-world datasets and test robustness across ecological and cultural contexts.

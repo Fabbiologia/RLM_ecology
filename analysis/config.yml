@@ -1,0 +1,94 @@
+seed: 123
+n_sites: 120
+n_times: 6
+n_mpas: 24
+sites_per_mpa: 5
+regions: ["GulfA", "GulfB", "PacificN", "PacificS"]
+
+# Ecological latent ranges (rough, literature-informed placeholders)
+biomass:
+  apex_mean: 80    # kg/ha
+  apex_sd: 40
+  meso_mean: 250
+  meso_sd: 120
+  herb_mean: 300
+  herb_sd: 150
+coral_cover:
+  mean: 0.35
+  sd: 0.15
+macroalgae_cover:
+  mean: 0.20
+  sd: 0.12
+rugosity:
+  mean: 1.5
+  sd: 0.5
+
+# Autoregression and shocks
+ar_phi: 0.7
+bleaching_prob: 0.15
+bleaching_impact_mean: 0.07   # absolute coral cover drop
+bleaching_impact_sd: 0.04
+
+# Covariate distributions
+depth_m:
+  mean: 12
+  sd: 6
+exposure: ["sheltered","moderate","exposed"]
+tourism_index_mean: 0.4
+tourism_index_sd: 0.25
+enforcement_index_mean: 0.5
+enforcement_index_sd: 0.25
+distance_to_market_km_mean: 120
+distance_to_market_km_sd: 90
+years_since_protection_mean: 8
+years_since_protection_sd: 6
+
+# Detection & count noise (UVC)
+detect_base: 0.65
+detect_depth_effect: -0.02     # per meter
+detect_visibility_levels: ["poor","ok","good","excellent"]
+detect_visibility_effects:     # multiplies on detect_base
+  poor: 0.6
+  ok: 0.8
+  good: 1.0
+  excellent: 1.1
+size_error_cv: 0.25
+count_overdisp_k: 1.2          # NB overdispersion
+
+# Text log controls
+language_mix: {en: 0.7, es: 0.3}
+allow_numeric_hints: true
+numeric_hint_jitter: 0.25      # ±25%
+drop_sentence_prob: 0.1
+observer_personas:
+  - id: "optimistic"
+    bias: {abundance: 0.15, size: 0.1}
+    verbosity: 0.6
+    domain_focus: "functional"
+  - id: "pessimistic"
+    bias: {abundance: -0.15, size: -0.1}
+    verbosity: 0.5
+    domain_focus: "benthic"
+  - id: "terse"
+    bias: {abundance: 0.0, size: 0.0}
+    verbosity: 0.3
+    domain_focus: "general"
+  - id: "verbose_taxonomic"
+    bias: {abundance: 0.05, size: 0.0}
+    verbosity: 0.9
+    domain_focus: "taxonomic"
+
+# Quantifier mapping (fuzzy)
+quantifiers:
+  none:        [0, 0]
+  few:         [1, 5]
+  some:        [6, 20]
+  many:        [21, 60]
+  abundant:    [61, 150]
+  swarms:      [151, 400]
+
+# Train/val/test
+split:
+  strategy: "group_by_site"    # or "group_by_mpa"
+  val_frac: 0.15
+  test_frac: 0.15

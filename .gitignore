@@ -1,0 +1,26 @@
+.Rproj.user/
+.Rhistory
+.RData
+renv/library/
+.DS_Store
+.Renv
+.Ruserdata
+_targets/
+
+# Python environment and cache
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Large model files and checkpoints
+models/
+*.safetensors
+*.pt
+*.bin
+checkpoint-*/
+
+# Data files that can be regenerated
+data/processed/
+figs/

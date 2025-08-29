@@ -1,0 +1,12 @@
+# Results
+
+## Predictive performance
+Comparisons across modalities showed variable performance by ecological target and model. Tabular baselines and RLM achieved comparable accuracy for biomass metrics, while RLM retained performance under textual observer variability.  
+
+Table 1 summarises predictive metrics (RMSE, MAE, R², ρ) for val/test splits across models.  
+
+## Figures
+- ![Model comparison bars](../figs/figure_model_rmse_bars.png)  
+- ![Parity plots for biomass_total](../figs/figure_parity_biomass_all.png)  
+- ![Residuals for biomass_total](../figs/figure_residuals_biomass_all.png)  
+- ![Calibration for coral_cover](../figs/figure_calibration_coral.png)

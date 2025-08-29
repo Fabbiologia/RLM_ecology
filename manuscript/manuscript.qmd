@@ -1,0 +1,40 @@
+---
+title: "Text Logs vs Visual Census: A Synthetic Benchmark for Reef Ecology and MPA Management"
+author:
+  - name: "Your Name"
+    affiliation: "Your Institution"
+date: "`r format(Sys.Date(), '%Y-%m-%d')`"
+keywords: ["reef ecology","marine protected areas","text-to-number regression","synthetic data","targets","Quarto"]
+format:
+  docx: default
+bibliography: references.bib
+---
+
+```{r}
+#| include: false
+set.seed(123)
+```
+
+```{r}
+#| child: sections/01_title_abstract.qmd
+```
+
+```{r}
+#| child: sections/02_introduction.qmd
+```
+
+```{r}
+#| child: sections/03_methods.qmd
+```
+
+```{r}
+#| child: sections/04_results.qmd
+```
+
+```{r}
+#| child: sections/05_discussion.qmd
+```
+
+```{r}
+#| child: sections/06_supplementary.qmd
+```

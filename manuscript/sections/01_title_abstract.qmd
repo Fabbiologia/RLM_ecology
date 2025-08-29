@@ -1,0 +1,6 @@
+# Title Page and Abstract
+
+::: {.abstract}
+**Abstract.**  
+This study introduces a synthetic experiment evaluating whether unstructured text logs can substitute or complement visual census (UVC) data in reef ecology and marine protected area monitoring. We implement a regression language model (RLM) framework to predict ecological indicators directly from diver-style text logs, benchmarked against classical tabular models trained on simulated UVC features. Using synthetic reef state simulations, both modalities were compared in predictive accuracy, uncertainty calibration, and robustness to observer variation. Results indicate conditions where text logs approximate or surpass tabular baselines, particularly when qualitative and contextual descriptors are available. These findings highlight the potential of low-barrier, text-first monitoring approaches in ecology.  
+:::

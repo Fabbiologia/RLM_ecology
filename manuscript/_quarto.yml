@@ -1,0 +1,19 @@
+project:
+  type: manuscript
+
+manuscript:
+  article: manuscript.qmd
+
+format:
+  docx:
+    toc: true
+    number-sections: true
+    reference-doc: reference.docx   # Ecology Letters template
+
+execute:
+  echo: false
+  warning: false
+  message: false
+
+bibliography: references.bib
+csl: ecology-letters.csl   # optional CSL for journal citations

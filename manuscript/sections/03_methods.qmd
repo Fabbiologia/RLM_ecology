@@ -1,0 +1,19 @@
+# Methods
+
+## Synthetic ecological simulator
+A latent ecological process was simulated across sites and time, including fish biomass (apex predators, mesopredators, herbivores), benthic cover (coral, macroalgae), and rugosity. Autoregression and stochastic bleaching shocks were incorporated.  
+
+## Observation models
+Two observation channels were generated:
+- **UVC tabular counts**: imperfect detection, visibility- and depth-dependent biases, size-class error.  
+- **Text logs**: qualitative quantifiers, noisy numeric hints, observer personas, and multilingual variation.  
+
+## Regression models
+- **Tabular baselines**: GLMNET, Random Forest (ranger), and XGBoost.  
+- **RLM**: text-to-text regression via RegressLM [@RegressLM2025] or T5 fallback.  
+
+## Evaluation metrics
+Performance was assessed by RMSE, MAE, R², and Spearman correlation. Calibration was inspected for coral cover predictions.  
+
+## Workflow
+All steps were orchestrated in R with the `targets` pipeline. Synthetic data, predictions, metrics, and figures were saved for reproducibility.

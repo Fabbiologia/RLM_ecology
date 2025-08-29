@@ -1,0 +1,5 @@
+# Supplementary Materials
+
+- Additional simulation parameter ranges (config.yml).  
+- Full split assignments and random seeds.  
+- Extended figures from robustness tests (missingness, domain shifts).
